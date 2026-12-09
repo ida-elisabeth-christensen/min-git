@@ -1,0 +1,27 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rhistory
+.RData
+.DS_Store
+
+# Util
+util.R
+Util.R
+credentials.json
+.Renviron
+.RData
+.Rhistory
+.DS_Store
+.DS_Store
+
+SQL/Data/
+SQL/my.ini
+*.mov
+*.mp4
